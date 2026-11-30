@@ -18,14 +18,15 @@ window.SKY_DATA = {
 
   fixtures: [
     {
-      date: "2026-11-30",
+      date: "2026-12-02",
       round: "Liga · Grupo A · Jornada 5",
       competition: "liga",
       jornada: 5,
-      time: null,
+      time: "22:30",
       home: "BixsGang FC",
       away: "M+Qpizza SKY FC",
-      venue: null
+      venue: "Campo José Copete · Copete 1 · C/ Arquitectura s/n · Albacete",
+      summary: "El M+Qpizza SKY FC visita al BixsGang FC el miércoles 2 de diciembre de 2026 a las 22:30 en el Campo de Fútbol José Copete 1 de Albacete, en la jornada 5 de la Liga Senior de Fútbol 7, Grupo A. Será el primer enfrentamiento entre ambos equipos."
     },
     {
       date: "2026-12-14",
