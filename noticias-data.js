@@ -1,6 +1,17 @@
 /* Catálogo oficial de noticias SKY FC */
 window.SKY_NEWS = [
   {
+    "date": "2026-11-30",
+    "title": "Jornada 4 | SKY FC 1-11 Muchismo del Sur",
+    "mediaType": "image",
+    "mediaRef": "crest",
+    "text": "El M+Qpizza SKY FC cayó por 1-11 ante Muchismo del Sur FC en la jornada 4 del Grupo A, disputada el miércoles 25 de noviembre de 2026 a las 22:30 en el Campo José Copete 1 de Albacete. Asier González Sánchez marcó el gol del equipo. El resultado y el goleador constan en la ficha del encuentro.",
+    "slug": "resultado-sky-muchismo-del-sur-jornada-4",
+    "category": "Resultados",
+    "cover": "/escudo-oficial-skyfc.webp",
+    "url": "/noticias/resultado-sky-muchismo-del-sur-jornada-4.html"
+  },
+  {
     "date": "2026-11-23",
     "title": "Semana de partido: SKY FC prepara la jornada 4 frente a Muchismo del Sur",
     "mediaType": "image",
