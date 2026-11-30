@@ -203,6 +203,12 @@ window.SKY_DATA = {
         "status": "Inscrito"
     },
     {
+        "number": 9,
+        "name": "JOSAN",
+        "fullName": "José Ángel",
+        "status": "Inscrito"
+    },
+    {
         "number": 10,
         "name": "ASIER",
         "fullName": "Asier González Sánchez",
