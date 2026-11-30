@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://sky-fc-web.vercel.app/</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://sky-fc-web.vercel.app/noticias.html</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://sky-fc-web.vercel.app/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://sky-fc-web.vercel.app/noticias.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://sky-fc-web.vercel.app/noticias/resultado-sky-muchismo-del-sur-jornada-4.html</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://sky-fc-web.vercel.app/noticias/regreso-david-calvo-9-noviembre.html</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://sky-fc-web.vercel.app/noticias/amistoso-wolfosburgo-9-noviembre.html</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://sky-fc-web.vercel.app/noticias/javi-mendoza-dorsal-15.html</loc><lastmod>2026-11-09</lastmod></url>
@@ -18,14 +19,14 @@
   <url><loc>https://sky-fc-web.vercel.app/noticias/inscripcion-liga-futbol-7.html</loc><lastmod>2026-10-05</lastmod></url>
   <url><loc>https://sky-fc-web.vercel.app/noticias/plantilla-oficial-2026-27.html</loc><lastmod>2026-10-05</lastmod></url>
   <url><loc>https://sky-fc-web.vercel.app/noticias/nueva-web-oficial.html</loc><lastmod>2026-10-05</lastmod></url>
-  <url><loc>https://sky-fc-web.vercel.app/partidos.html</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://sky-fc-web.vercel.app/partidos.html</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://sky-fc-web.vercel.app/partido.html</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://sky-fc-web.vercel.app/partido.html?partido=liga-j1-2026-10-29</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://sky-fc-web.vercel.app/partido.html?partido=amistoso-2026-10-21-muchismo-del-sur-fc</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://sky-fc-web.vercel.app/partido.html?partido=amistoso-2026-11-09-wolfosburgo-fc</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://sky-fc-web.vercel.app/partido.html?partido=liga-j2-2026-11-12</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://sky-fc-web.vercel.app/partido.html?partido=liga-j3-2026-11-16</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://sky-fc-web.vercel.app/partido.html?partido=liga-j4-2026-11-23</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://sky-fc-web.vercel.app/partido.html?partido=liga-j4-2026-11-25</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://sky-fc-web.vercel.app/partido.html?partido=liga-j5-2026-11-30</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://sky-fc-web.vercel.app/partido.html?partido=liga-j6-2026-12-14</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://sky-fc-web.vercel.app/partido.html?partido=liga-j7-2026-12-21</loc><lastmod>2026-11-09</lastmod></url>
