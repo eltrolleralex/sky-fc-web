@@ -18,16 +18,6 @@ window.SKY_DATA = {
 
   fixtures: [
     {
-      date: "2026-11-25",
-      round: "Liga · Grupo A · Jornada 4",
-      competition: "liga",
-      jornada: 4,
-      time: "22:30",
-      home: "M+Qpizza SKY FC",
-      away: "Muchismo del Sur FC",
-      venue: "Campo José Copete · Albacete"
-    },
-    {
       date: "2026-11-30",
       round: "Liga · Grupo A · Jornada 5",
       competition: "liga",
@@ -80,6 +70,23 @@ window.SKY_DATA = {
   ],
 
   results: [
+    {
+      date: "2026-11-25",
+      round: "Liga · Grupo A · Jornada 4",
+      competition: "liga",
+      jornada: 4,
+      time: "22:30",
+      home: "M+Qpizza SKY FC",
+      away: "Muchismo del Sur FC",
+      homeScore: 1,
+      awayScore: 11,
+      venue: "Campo José Copete · Copete 1 · Albacete",
+      summary: "El M+Qpizza SKY FC perdió 1-11 frente a Muchismo del Sur FC en la jornada 4 de la liga, disputada el miércoles 25 de noviembre de 2026 a las 22:30 en el Campo José Copete 1. Asier González Sánchez anotó el único gol del SKY FC. Los minutos de los goles y las incidencias disciplinarias no están confirmados.",
+      events: [
+        { type: "goal", team: "sky", player: "Asier González Sánchez", number: 10 }
+      ],
+      cards: null
+    },
     {
       date: "2026-11-17", round: "Liga · Grupo A · Jornada 3",
       competition: "liga", jornada: 3, time: "22:30",
