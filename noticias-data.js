@@ -1,6 +1,17 @@
 /* Catálogo oficial de noticias SKY FC */
 window.SKY_NEWS = [
   {
+  "date": "2026-12-01",
+  "title": "Jornada 5 | SKY FC visita a BixsGang FC este miércoles",
+  "mediaType": "image",
+  "mediaRef": "crest",
+  "text": "El miércoles 2 de diciembre de 2026, a las 22:30, M+Qpizza SKY FC se enfrenta a BixsGang FC en el Campo José Copete 1 de Albacete, en la jornada 5 del Grupo A de la Liga Senior de Fútbol 7. Será el primer enfrentamiento entre ambos equipos.",
+  "slug": "previa-bixsgang-jornada-5",
+  "category": "Previas",
+  "cover": "/escudo-oficial-skyfc.webp",
+  "url": "/partido.html?partido=liga-j5-2026-12-02"
+},
+  {
     "date": "2026-11-30",
     "title": "Jornada 4 | SKY FC 1-11 Muchismo del Sur",
     "mediaType": "image",
