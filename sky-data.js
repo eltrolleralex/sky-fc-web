@@ -29,16 +29,6 @@ window.SKY_DATA = {
       summary: "El M+Qpizza SKY FC visita al BixsGang FC el miércoles 2 de diciembre de 2026 a las 22:30 en el Campo de Fútbol José Copete 1 de Albacete, en la jornada 5 de la Liga Senior de Fútbol 7, Grupo A. Será el primer enfrentamiento entre ambos equipos."
     },
     {
-      date: "2026-12-14",
-      round: "Liga · Grupo A · Jornada 6",
-      competition: "liga",
-      jornada: 6,
-      time: null,
-      home: "M+Qpizza SKY FC",
-      away: "OLD Legends",
-      venue: null
-    },
-    {
       date: "2026-12-21",
       round: "Liga · Grupo A · Jornada 7",
       competition: "liga",
@@ -71,6 +61,61 @@ window.SKY_DATA = {
   ],
 
   results: [
+    {
+      "date": "2026-12-14",
+      "round": "Liga · Grupo A · Jornada 6",
+      "competition": "liga",
+      "jornada": 6,
+      "time": "22:30",
+      "home": "M+Qpizza SKY FC",
+      "away": "OLD Legends",
+      "homeScore": 3,
+      "awayScore": 4,
+      "venue": "Campos Municipales Alba Redondo · Campo 2A · Albacete",
+      "summary": "Derrota por la mínima ante Old Legends en la jornada 6. Javier Sánchez Silvestre, Miguel Pardo Fernández y Rubén Delegido Muñoz marcaron un gol cada uno. Asier González y Rubén Delegido sufrieron lesiones durante el encuentro que requirieron atención hospitalaria. Los minutos de los goles no están confirmados.",
+      "events": [
+        {
+          "type": "goal",
+          "team": "sky",
+          "player": "Javier Sánchez Silvestre",
+          "number": 17
+        },
+        {
+          "type": "goal",
+          "team": "sky",
+          "player": "Miguel Pardo Fernández",
+          "number": 19
+        },
+        {
+          "type": "goal",
+          "team": "sky",
+          "player": "Rubén Delegido Muñoz",
+          "number": 99
+        },
+        {
+          "type": "goal",
+          "team": "rival",
+          "player": "Francisco Javier Martínez Picazo",
+          "number": 23
+        },
+        {
+          "type": "goal",
+          "team": "rival",
+          "player": "José Avelino Zornoza Ruiz"
+        },
+        {
+          "type": "goal",
+          "team": "rival",
+          "player": "José Ignacio Heredia Lasheras"
+        },
+        {
+          "type": "goal",
+          "team": "rival",
+          "player": "Sergio López Martínez"
+        }
+      ],
+      "cards": null
+    },
     {
       date: "2026-11-25",
       round: "Liga · Grupo A · Jornada 4",
@@ -291,8 +336,30 @@ window.SKY_DATA = {
     { role: "Tesorero", name: "Pedro Miguel Ruiz Richart", secondaryRole: "Entrenador" }
   ],
 
-  injuryUpdatedAt: "2026-11-10",
+  injuryUpdatedAt: "2026-12-15",
   injuries: [
+    {
+      "id": "asier-gonzalez-tobillo-2026-12-14",
+      "number": 10,
+      "playerName": "Asier González Sánchez",
+      "role": "Capitán · dorsal 10",
+      "type": "Esguince de tobillo izquierdo",
+      "since": "2026-12-14",
+      "state": "active",
+      "context": "Lesión durante la jornada 6 frente a Old Legends en los Campos Municipales Alba Redondo (campo 2A). Atendido en Urgencias del Hospital General Universitario de Albacete; radiografía sin lesión ósea aguda e inmovilización mediante férula. Pendiente de seguimiento y revisión de la férula por la mutua deportiva. Gestiones de asistencia y seguimiento en Albacete en curso.",
+      "returnNote": "Sin fecha de regreso confirmada · pendiente de revisión y alta médica"
+    },
+    {
+      "id": "ruben-delegido-radio-derecho-2026-12-14",
+      "number": 99,
+      "playerName": "Rubén Delegido Muñoz",
+      "role": "Jugador · dorsal 99",
+      "type": "Fractura del extremo distal del radio derecho (muñeca derecha)",
+      "since": "2026-12-14",
+      "state": "active",
+      "context": "Lesión durante la jornada 6 frente a Old Legends en los Campos Municipales Alba Redondo (campo 2A). Atendido en Urgencias del Hospital General Universitario de Albacete, donde se realizó una reducción cerrada bajo anestesia local, inmovilización mediante férula y control radiográfico. Pendiente de seguimiento por la mutua deportiva; gestiones para recibir asistencia en Albacete en curso.",
+      "returnNote": "Sin fecha de regreso confirmada · pendiente de valoración traumatológica y alta médica"
+    },
     {
       id: "sergio-requena-menisco",
       number: 4,

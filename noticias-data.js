@@ -1,6 +1,26 @@
 /* Catálogo oficial de noticias SKY FC */
 window.SKY_NEWS = [
   {
+    "date": "2026-12-15",
+    "title": "Comunicado oficial de la directiva | Incidentes de la jornada 6",
+    "mediaType": "image",
+    "text": "La directiva del M+Qpizza SKY FC presentará una queja formal tras los incidentes denunciados durante el encuentro frente a Old Legends. Dos jugadores precisaron asistencia hospitalaria. El club solicita la revisión de los hechos y de la actuación arbitral.",
+    "slug": "comunicado-directiva-jornada-6",
+    "category": "Club",
+    "cover": "/media/noticias/comunicado-jornada-6-portada.jpg",
+    "url": "/noticias/comunicado-directiva-jornada-6.html"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Crónica J6 | SKY FC 3-4 Old Legends",
+    "mediaType": "image",
+    "text": "El M+Qpizza SKY FC perdió por la mínima en la jornada 6, con goles de Javier Sánchez Silvestre, Miguel Pardo Fernández y Rubén Delegido Muñoz. El resultado deportivo pasó a un segundo plano por las lesiones de Asier y Rubén.",
+    "slug": "cronica-sky-old-legends-jornada-6",
+    "category": "Crónicas",
+    "cover": "/media/noticias/resultado-jornada-6-portada.jpg",
+    "url": "/noticias/cronica-sky-old-legends-jornada-6.html"
+  },
+  {
   "date": "2026-12-01",
   "title": "Jornada 5 | SKY FC visita a BixsGang FC este miércoles",
   "mediaType": "image",
